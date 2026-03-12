@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lanchonete Sabor & Cia</title>
+<style>
+ body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #ffffff;
+}
+header {
+    background-color: #ad1919; 
+    color: white; 
+    padding: 20px;
+    text-align: center;
+}
+nav {
+    background-color: #000000; 
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    color: rgb(202, 202, 202); 
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+section {
+    padding: 20px;
+}
+.menu {
+    color: #ffffff;
+    display: flex; flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+.item { 
+    background-color: rgb(109, 9, 9); 
+    border-radius: 8px;
+    box-shadow: 0 0 10px Orgba(0,0,0,0.1); 
+    width: 250px; 
+    padding: 15px;
+    text-align: center;
+}
+.item img {
+    width: 100%; 
+    border-radius: 8px;
+}
+.price {
+    color:#ffffff; 
+    font-size: 18px; 
+    font-weight: bold;
+}
+footer {
+    background-color: #003049;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+form {
+    max-width: 408px;
+    margin: auto; 
+    display: flex;
+    flex-direction: column;
+}
+input, textarea, button {
+    margin: 8px 0; 
+    padding: 10px;
+    font-size: 16px;
+}
+button {
+    background-color: #d62828;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #ffffff;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Enhypen no Brasil</h1>
+<p>Future of kpop</p>
+</header>
+
+<nav>
+    <a href="#menu"></a>
+    <a href="#sobre"></a>
+    <a href="contato"></a>
+</nav>
+
+<section id="menu">
+    <h2>Shows no Brasil</h2>
+    <div class="menu">
+       <div class="item">
+         <img src="https://i.pinimg.com/736x/a1/fc/15/a1fc1577b9e0fd4a51373b01d95a8efb.jpg" alt="Sabrina">
+         <h3>São Paulo</h3>
+         <p> 20 de março – 20h
+         <p>Allianz Parque — São Paulo
+         <p class="price">Meia R$ 350,00</p>
+         <p class="price">Inteira R$ 700,00</p>
+    </div> 
+
+    <div class="item">
+         <img src="https://i.pinimg.com/736x/4e/b1/fa/4eb1fad23d5b151ad632664c033f31ca.jpg" alt="Batata Frita">
+         <h3>Rio de Janeiro</h3>
+         <p>23 de março – 20h
+         <p>Jeunesse Arena — Rio de Janeiro
+         <p class="price">Meia R$ 350,00</p>
+         <p class="price">Inteira R$ 700,00</p>
+    </div>
+
+    <div class="item">
+         <img src="https://i.pinimg.com/736x/44/fe/ea/44feea89d8998b6a764a1759ae8c7c31.jpg" alt="Milkshake">
+         <h3>São Paulo</h3>
+         <p>25 de março – 20h
+         <p>Espaço Unimed — São Paulo</p> 
+         <p class="price">Meia R$ 350,00</p>
+         <p class="price">Inteira R$ 700,00</p>
+    </div>
+  </div>
+</section>
+
+<section id="sobre">
+    <h2>Informações sobre os shows</h2>
+    <p>
+        A turnê de Enhypen promete uma experiência inesquecível para os fãs 
+        brasileiros, com um espetáculo cheio de energia, iluminação especial e uma produção 
+        moderna. Durante o show, a cantora apresenta sucessos marcantes da carreira e 
+        momentos interativos com o público. A performance mistura pop, coreografias e cenários 
+        envolventes que tornam cada apresentação única. O evento também contará com abertura 
+        dos portões antecipada e espaços dedicados para fãs e merchandising oficial. É uma 
+        oportunidade especial para viver de perto a energia de um dos maiores nomes do pop atual. 
+</p>
+</section>
+
+<section id="contato">
+    <h2>Fale conosco para comprar seu ingresso</h2>
+    <form>
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu e-mail" required>
+        <textarea rows="4" placeholder="Sua mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section> 
+
+<div class="lineup">
+    <!--Lista d artista-->
+    <h2>Line-up</h2>
+
+    <nav>
+        <a href="Enhypen.html">Enhypen</a>
+        <a href="billie.html">Billie Eilish</a>
+        <a href="sabrina.html">Sabrina Carpenter</a>
+        <a href="weekend.html">The Weekend</a>
+     </nav>
+</div>
+<footer>
+<p>&copy; 2026 Lanchonete Sabor & Cia - Todos os direitos reservados.</p>
+</body>
+</html>
